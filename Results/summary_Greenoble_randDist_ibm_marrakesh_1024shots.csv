@@ -1,0 +1,13 @@
+Iteration;Problem;QPU;Qubits;Searched;T_transp;T_exec;T_res;IBM_whole_time;IBM_usage_time;G_orig;G_transp;depth_orig;depth_transp;Mean_err;Job id;Algorithm
+1;Greenoble_prueba;ibm_marrakesh;5;21;1.5517;2.0146;9.8317;7.811988;4;11;75410;3;48197;0.519839;d5rrqcjv0pgs7392102g;Grenoble
+2;Greenoble_prueba;ibm_marrakesh;5;21;1.6144;1.7219;9.3649;7.622933;4;11;75725;3;48526;0.498595;d5rrqg7eglic739uned0;Grenoble
+3;Greenoble_prueba;ibm_marrakesh;5;21;1.613;1.5418;9.4425;7.619401;4;11;75375;3;48206;0.547726;d5rrqj8ubqnc73c3vnjg;Grenoble
+4;Greenoble_prueba;ibm_marrakesh;5;21;1.5683;2.4842;11.8647;7.986726;4;11;75496;3;48299;0.478087;d5rrqmoubqnc73c3vnog;Grenoble
+5;Greenoble_prueba;ibm_marrakesh;5;21;1.6002;4.5635;10.0247;8.723791;5;11;75852;3;48570;0.458539;d5rrqt0ubqnc73c3vnv0;Grenoble
+6;Greenoble_prueba;ibm_marrakesh;5;21;1.5186;1.5318;10.1418;7.999425;4;11;75908;3;48547;0.504618;d5rrr08ubqnc73c3vo30;Grenoble
+7;Greenoble_prueba;ibm_marrakesh;5;21;1.5698;1.6075;9.9915;7.826185;4;11;75237;3;48196;0.490121;d5rrr40ubqnc73c3vo7g;Grenoble
+8;Greenoble_prueba;ibm_marrakesh;5;21;1.6683;1.6279;8.9032;7.282042;4;11;75465;3;48231;0.49489;d5rrr7neglic739unf8g;Grenoble
+9;Greenoble_prueba;ibm_marrakesh;5;21;1.5615;1.4148;9.5866;7.86484;4;11;75515;3;48400;0.51616;d5rrraveglic739unfc0;Grenoble
+10;Greenoble_prueba;ibm_marrakesh;5;21;1.5705;1.6731;9.6625;7.981528;4;11;75455;3;48060;0.487078;d5rrre0ubqnc73c3vohg;Grenoble
+;;;;;;;;;;;;;;;;
+;;;;;1.58363;2.01811;9.88141;7.8718859;4.1;11;75543.8;3;48323.2;0.4995653;;
